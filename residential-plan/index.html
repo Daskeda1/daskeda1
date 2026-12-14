@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
 <link rel="icon" href="data:," />
-<title>Residential Plan</title>
+<title>Ghson — Model A</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -61,13 +61,8 @@
     margin:0;font-size:clamp(28px,3.4vw,40px);line-height:1.08;font-weight:600;letter-spacing:-.02em;
     white-space:nowrap;
   }
-  .subtitle{margin:7px 0 0;color:var(--muted);font-size:15px;font-weight:400;white-space:nowrap}
-  .step-pill{
-    display:inline-flex;align-items:center;gap:7px;margin-top:12px;
-    padding:5px 12px;border:1px solid var(--line);border-radius:999px;
-    background:rgba(255,255,255,.75);color:var(--muted);font-size:12.5px;font-weight:500;
-  }
-  .step-pill .dot{width:7px;height:7px;border-radius:50%;background:var(--brown);flex:0 0 auto}
+  .model{margin:5px 0 0;color:var(--brown);font-size:16px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap}
+  .subtitle{margin:5px 0 0;color:var(--muted);font-size:15px;font-weight:400;white-space:nowrap}
 
   nav.tabs{
     display:flex;align-items:center;gap:2px;
@@ -135,15 +130,6 @@
   .room-label.blue i{background:var(--blue)}
   .room-label.service{color:var(--muted);font-weight:500}
   .room-label.service i{background:var(--faint)}
-
-  .plan-caption{
-    display:flex;align-items:center;gap:18px;flex-wrap:wrap;justify-content:center;
-    margin-top:14px;color:var(--muted);font-size:13px;
-  }
-  .plan-caption .dims{font-weight:500;color:#55524c}
-  .swatches{display:inline-flex;align-items:center;gap:12px}
-  .swatch{display:inline-flex;align-items:center;gap:6px}
-  .swatch i{width:13px;height:13px;border-radius:4px;border:1px solid rgba(20,19,16,.12);display:block}
 
   /* placeholder views */
   .placeholder{position:relative;width:min(880px,100%);max-height:100%}
@@ -265,13 +251,12 @@
     header{flex-direction:column;gap:14px;padding:20px 18px 4px}
     h1{font-size:29px}
     .subtitle{font-size:13.5px}
-    .step-pill{margin-top:9px}
+    .model{font-size:14px}
     nav.tabs{width:100%;margin-top:0}
     nav.tabs button{flex:1 1 0;justify-content:center;padding:9px 6px;font-size:14.5px}
     main.stage{padding:10px 14px 2px}
     .view{padding:10px 14px 2px}
     .room-label{font-size:10.5px;padding:3px 8px 3px 6px;gap:4px}
-    .plan-caption{gap:8px 14px;font-size:12px;margin-top:10px}
     .placeholder .wrap{padding:20px 12px}
     .placeholder-card{padding:28px 22px 26px}
     .placeholder h2{font-size:22px}
@@ -475,9 +460,9 @@
 
   <header>
     <div class="title-block">
-      <h1>Residential Plan</h1>
+      <h1>Ghson</h1>
+      <p class="model">Model A</p>
       <p class="subtitle">1 bedroom &middot; 2 baths &middot; Living &middot; Kitchen</p>
-      <span class="step-pill"><span class="dot"></span><span dir="rtl" lang="ar">التصميم الداخلي ثلاثي الأبعاد — الشقة كلها</span></span>
     </div>
 
     <nav class="tabs" role="tablist" aria-label="Views">
@@ -509,14 +494,6 @@
             <span class="room-label service" style="left:51.5%;top:79%"><i></i>Service</span>
           </div>
         </div>
-      </div>
-      <div class="plan-caption">
-        <span class="dims">&asymp; 15 &times; 8.2 m &middot; <span dir="rtl" lang="ar">ارتفاع السقف ٣ م</span></span>
-        <span class="swatches" aria-label="Palette">
-          <span class="swatch"><i style="background:#5d3d2a"></i><span dir="rtl" lang="ar">خشب بني</span></span>
-          <span class="swatch"><i style="background:#5b7d9e"></i><span dir="rtl" lang="ar">أزرق</span></span>
-          <span class="swatch"><i style="background:#d8c6ab"></i><span dir="rtl" lang="ar">بيج</span></span>
-        </span>
       </div>
       <div class="mobile-note" dir="rtl" lang="ar">
         <h3>التقسيمة المعتمدة من التحليل</h3>
@@ -5421,7 +5398,7 @@ three/build/three.module.js:
     planImg.style.filter = "brightness(" + bright.toFixed(3) + ") sepia(" + sepia.toFixed(3) + ") saturate(" + sat.toFixed(3) + ")";
     planWash.style.background = s[3];
     planWash.style.opacity = s[4].toFixed(3);
-    app.style.setProperty("--stage-glow", "rgba(255,196,140," + (s[5] * 0.55).toFixed(3) + ")");
+    app.style.setProperty("--stage-glow", "rgba(255,196,140," + (s[5] * 0.28).toFixed(3) + ")");
     phImgs.forEach(function(img){
       img.style.filter = "grayscale(" + (furnitureOn ? 0.55 : 0.9) + ") blur(2px) brightness(" + (0.72 + bright * 0.34).toFixed(3) + ") sepia(" + sepia.toFixed(3) + ")";
     });
@@ -6031,27 +6008,65 @@ three/build/three.module.js:
       H.cyl(g,MAT.blueDeep,0.0035,0.0025,0.07,1.335,0.12,fz,5).castShadow=false;
     return g;
   }
-  /* boucle barrel armchair on a bronze swivel disc.
-     Footprint 0.96 x 0.84, as the plan. */
+  /* Tailored wingback lounge chair: channel-stitched tall back,
+     angled wings, slim sloping arms with walnut caps, splayed
+     tapered walnut legs with brass sabots. Same footprint
+     (0.96 x 0.84) and plan positions as before. */
   function photoArmchair(H, MAT, parent, x, z, ry){
     var g=H.grp(parent,x,z,ry||0);
-    H.mesh(g,latheDiscGeometry(0.34,0.035,0.014,44),MAT.bronze,0,0.02,0);
-    H.cyl(g,MAT.bronze,0.05,0.07,0.10,0,0.085,0,20);
-    H.mesh(g,latheDiscGeometry(0.42,0.26,0.06,48),MAT.blueDeep,0,0.26,0);
-    var shellMat=MAT.blue.clone(); shellMat.side=THREE.DoubleSide;
-    var shell=H.mesh(g,new THREE.CylinderGeometry(0.47,0.425,0.58,52,1,true,Math.PI*0.42,Math.PI*1.16),
-      shellMat,0,0.60,-0.02);
-    shell.scale.set(1,1,0.92);
-    var rim=H.mesh(g,new THREE.TorusGeometry(0.47,0.038,12,52,Math.PI*1.16),MAT.blue,0,0.89,-0.02);
-    rim.rotation.x=Math.PI/2; rim.rotation.z=Math.PI*0.92; rim.scale.set(1,0.92,1);
-    var seat=H.cushion(g,MAT.blue,0.62,0.19,0.58,0,0.46,0.05,0.08,0.17);
-    seat.rotation.x=0.03;
-    H.piping(g,MAT.blueDeep,0.63,0.59,0,0.50,0.05,0.009);
-    var back=H.cushion(g,MAT.blueDeep,0.56,0.46,0.17,0,0.68,-0.22,0.08,0.19);
-    back.rotation.x=-0.16;
-    var pil=H.cushion(g,MAT.beige,0.36,0.36,0.14,0.05,0.62,-0.10,0.07,0.24);
-    pil.rotation.set(-0.22,0.14,0.07);
-    photoStitch(H,g,MAT.stitch,-0.24,0.82,-0.155,0.24,0.82,-0.155);
+    /* splayed tapered legs + brass sabots */
+    [[-0.35,0.27],[0.35,0.27],[-0.35,-0.27],[0.35,-0.27]].forEach(function(p){
+      var leg=H.cyl(g,MAT.walnutDark,0.030,0.017,0.34,p[0],0.17,p[1],14);
+      leg.rotation.z=(p[0]<0?1:-1)*0.07;
+      leg.rotation.x=(p[1]<0?-1:1)*0.06;
+      var foot=H.cyl(g,MAT.gold,0.019,0.016,0.055,
+        p[0]+(p[0]<0?-0.024:0.024),0.028,p[1]+(p[1]<0?-0.020:0.020),12);
+      foot.rotation.z=leg.rotation.z; foot.rotation.x=leg.rotation.x;
+    });
+    /* walnut seat rail + upholstered base */
+    H.rbox(g,MAT.walnut,0.82,0.055,0.68,0,0.315,0,0.018);
+    H.rbox(g,MAT.blueDeep,0.86,0.17,0.72,0,0.41,0.01,0.045);
+    photoStitch(H,g,MAT.stitch,-0.36,0.455,0.375,0.36,0.455,0.375);
+    /* crowned seat cushion */
+    var seat=H.cushion(g,MAT.blue,0.66,0.18,0.58,0,0.535,0.06,0.075,0.17);
+    seat.rotation.x=0.035;
+    H.piping(g,MAT.blueDeep,0.67,0.59,0,0.575,0.06,0.009);
+    photoStitch(H,g,MAT.stitch,-0.28,0.60,0.345,0.28,0.60,0.345);
+    /* tall reclined back: outer shell + vertical channel panels */
+    var back=H.rbox(g,MAT.blueDeep,0.82,0.66,0.15,0,0.82,-0.30,0.06);
+    back.rotation.x=-0.13;
+    for(var ch=0;ch<5;ch++){
+      var panel=H.cushion(g,ch%2?MAT.blue:MAT.blueDeep,0.145,0.56,0.10,
+        -0.29+ch*0.145,0.83,-0.215,0.045,0.16);
+      panel.rotation.x=-0.13;
+    }
+    [-0.2175,-0.0725,0.0725,0.2175].forEach(function(sx){
+      photoStitch(H,g,MAT.stitch,sx,0.60,-0.145,sx,1.06,-0.205);
+    });
+    /* headrest roll along the top of the back */
+    var roll=H.cyl(g,MAT.blue,0.055,0.055,0.72,0,1.13,-0.345,18);
+    roll.rotation.z=Math.PI/2; roll.rotation.x=-0.13;
+    /* angled wings sweeping forward from the back */
+    [-1,1].forEach(function(sd){
+      var wing=H.rbox(g,MAT.blueDeep,0.09,0.54,0.36,sd*0.405,0.84,-0.16,0.04);
+      wing.rotation.set(-0.10,sd*-0.38,sd*0.03);
+      var wingPad=H.cushion(g,MAT.blue,0.06,0.46,0.30,sd*0.375,0.84,-0.14,0.03,0.14);
+      wingPad.rotation.set(-0.10,sd*-0.38,sd*0.03);
+    });
+    /* slim sloping arms with walnut caps, front posts to the rail */
+    [-1,1].forEach(function(sd){
+      var arm=H.rbox(g,MAT.blueDeep,0.105,0.10,0.60,sd*0.40,0.685,0.03,0.04);
+      arm.rotation.x=0.055;
+      var cap=H.rbox(g,MAT.walnut,0.115,0.028,0.61,sd*0.40,0.745,0.03,0.012);
+      cap.rotation.x=0.055;
+      var post=H.rbox(g,MAT.walnutDark,0.045,0.34,0.045,sd*0.40,0.50,0.285,0.012);
+      post.rotation.x=0.05;
+      H.cyl(g,MAT.gold,0.026,0.026,0.02,sd*0.40,0.675,0.285,12);
+    });
+    /* small lumbar pillow */
+    var pil=H.cushion(g,MAT.beige,0.40,0.30,0.13,0.02,0.68,-0.10,0.06,0.22);
+    pil.rotation.set(-0.20,0.06,0.03);
+    photoStitch(H,g,MAT.stitch,-0.15,0.68,-0.028,0.19,0.68,-0.028);
     return g;
   }
   /* round boucle swivel chair (master), footprint 0.88 dia */
@@ -6919,7 +6934,7 @@ three/build/three.module.js:
           composer = new THREE.EffectComposer(renderer, rt);
           composer.addPass(new THREE.RenderPass(scene, camera));
           if(THREE.UnrealBloomPass){
-            bloomPass = new THREE.UnrealBloomPass(new THREE.Vector2(960,600), 0.16, 0.5, 0.88);
+            bloomPass = new THREE.UnrealBloomPass(new THREE.Vector2(960,600), 0.08, 0.35, 0.92);
             composer.addPass(bloomPass);
           }
           composer.addPass(new THREE.OutputPass());
@@ -7933,18 +7948,18 @@ three/build/three.module.js:
       });
       bounceLight.intensity = 1.45*dayF + 1.1*lampF;
       bounceLight.color.copy(sun.color).lerp(new THREE.Color(0xffd9a8), lampF*0.7);
-      lampLight.intensity = 9*lampF;
+      lampLight.intensity = 6*lampF;
       roomLights.forEach(function(pl){
-        pl.intensity = (1.5*dayF + 7.5*lampF) * pl.userData.factor;
+        pl.intensity = (1.5*dayF + 5.2*lampF) * pl.userData.factor;
       });
-      ceilingSpot.intensity = 0.35*dayF + 11*lampF;
-      tvGlow.intensity = 0.55 + 2.7*lampF;
-      if(tvGlowMaster) tvGlowMaster.intensity = 0.4 + 2.1*lampF;
-      mats.bulb.emissiveIntensity = 0.25 + 3.2*lampF;
-      mats.shadeGold.emissiveIntensity = 0.06 + 0.85*lampF;
-      if(mats.shadeCream) mats.shadeCream.emissiveIntensity = 0.08 + 1.15*lampF;
-      mats.down.emissiveIntensity = 0.18 + 2.0*lampF;
-      mats.cove.emissiveIntensity = 0.16 + 1.25*lampF;
+      ceilingSpot.intensity = 0.35*dayF + 7.5*lampF;
+      tvGlow.intensity = 0.4 + 1.5*lampF;
+      if(tvGlowMaster) tvGlowMaster.intensity = 0.3 + 1.2*lampF;
+      mats.bulb.emissiveIntensity = 0.2 + 1.4*lampF;
+      mats.shadeGold.emissiveIntensity = 0.05 + 0.4*lampF;
+      if(mats.shadeCream) mats.shadeCream.emissiveIntensity = 0.06 + 0.55*lampF;
+      mats.down.emissiveIntensity = 0.14 + 0.9*lampF;
+      mats.cove.emissiveIntensity = 0.12 + 0.55*lampF;
       mats.curtain.emissiveIntensity = 0.16*dayF + 0.05*lampF;
       mats.curtain.opacity = 0.30 + 0.14*night;
       mats.screen.emissiveIntensity = 0.82 + 0.55*lampF;
@@ -7953,8 +7968,8 @@ three/build/three.module.js:
       mats.glass.color.setHex(0xd7e8f2).lerp(new THREE.Color(0x2c3e63), night);
       dayMats.forEach(function(m){ m.opacity = 1-night; });
       nightMats.forEach(function(m){ m.opacity = night; });
-      poolMats.forEach(function(m){ m.opacity = 0.20*lampF; });
-      if(bloomPass) bloomPass.strength = 0.10 + 0.22*lampF;
+      poolMats.forEach(function(m){ m.opacity = 0.10*lampF; });
+      if(bloomPass) bloomPass.strength = 0.04 + 0.07*lampF;
       if(gradePass){
         var gu = gradePass.uniforms;
         gu.uSat.value = 0.97 + 0.04*lampF + 0.01*dayF;
@@ -8703,7 +8718,7 @@ three/build/three.module.js:
         composer.addPass(new THREE.RenderPass(scene, camera));
         if(THREE.UnrealBloomPass){
           bloomPass = new THREE.UnrealBloomPass(
-            new THREE.Vector2(960, 600), 0.22, 0.55, 0.86);
+            new THREE.Vector2(960, 600), 0.10, 0.35, 0.92);
           composer.addPass(bloomPass);
         }
         composer.addPass(new THREE.OutputPass());
@@ -10235,12 +10250,12 @@ three/build/three.module.js:
       fill.intensity = k.fill * (mode === "interior" ? 0.35 : 1);
       fill.color.copy(tmpC.copy(k.hemiSky).lerp(new THREE.Color(0xffffff), 0.5));
       var lampF = k.lamp;
-      lampLights.forEach(function(p){ p.intensity = 7.5*lampF; });
-      M.shade.emissiveIntensity = 0.08 + 1.6*lampF;
-      M.glow.emissiveIntensity = 0.22 + 2.4*lampF;
+      lampLights.forEach(function(p){ p.intensity = 5*lampF; });
+      M.shade.emissiveIntensity = 0.06 + 0.8*lampF;
+      M.glow.emissiveIntensity = 0.18 + 1.1*lampF;
       interiorLights.forEach(function(p){
         p.intensity = mode === "interior"
-          ? (0.14*dayF + 2.7*lampF) * (p.userData.factor || 1) : 0;
+          ? (0.14*dayF + 1.9*lampF) * (p.userData.factor || 1) : 0;
       });
       var inside = mode === "interior";
       windowLights.forEach(function(sp){
@@ -10256,19 +10271,19 @@ three/build/three.module.js:
       });
       ceilingSpots.forEach(function(cs){
         cs.intensity = inside
-          ? (0.7*dayF + 9.5*lampF) * (cs.userData.factor || 1) : 0;
+          ? (0.7*dayF + 6.5*lampF) * (cs.userData.factor || 1) : 0;
         cs.castShadow = inside && lampF > 0.04;
       });
-      tvGlow.intensity = mode === "interior" ? 2.4*lampF : 0;
-      downMat.emissiveIntensity = 0.14 + 1.7*lampF;
-      coveMat.emissiveIntensity = 0.1 + 1.0*lampF;
+      tvGlow.intensity = mode === "interior" ? 1.3*lampF : 0;
+      downMat.emissiveIntensity = 0.11 + 0.8*lampF;
+      coveMat.emissiveIntensity = 0.08 + 0.5*lampF;
       M.curtain.emissiveIntensity = k.curtain + 0.07*lampF;
       tvScreenMat.emissiveIntensity = 0.3 + 0.75*lampF;
-      poolMat.opacity = 0.16*lampF;
+      poolMat.opacity = 0.08*lampF;
       skyMats.forEach(function(m){ m.color.copy(k.sky); });
       M.glass.color.copy(tmpC.copy(glassDay).lerp(glassNight, night));
       M.glass.opacity = 0.08 + 0.2*night;
-      cityGlowMat.opacity = 0.85*night;
+      cityGlowMat.opacity = 0.5*night;
       if("environmentIntensity" in scene)
         scene.environmentIntensity = inside
           ? 0.26 - 0.15*night : 0.48 - 0.26*night;
@@ -10281,7 +10296,7 @@ three/build/three.module.js:
         gu.uVignette.value = inside ? 0.26 : 0.16;
         gu.uGrain.value = 0.009 + 0.006*night;
       }
-      if(bloomPass) bloomPass.strength = 0.1 + 0.2*lampF;
+      if(bloomPass) bloomPass.strength = 0.04 + 0.06*lampF;
       renderer.toneMappingExposure = k.exp;
       renderer.shadowMap.needsUpdate = true;
       for(var i=1;i<bgStops.length;i++){
